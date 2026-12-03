@@ -23,7 +23,7 @@
   <meta property="og:type" content="website">
 
   <meta property="og:image"
-        content="https://sbssdtemps.com/SB-SSD-Temps-NVMe-Temperature-Monitor.png">
+        content="https://sbssdtemps.com/sb-ssd-temps-v1.51-dashboard.png">
 
   <meta property="og:image:alt"
         content="SB SSD TEMPS portable Windows SSD and NVMe temperature monitoring software">
@@ -219,6 +219,12 @@
       border-radius: 10px;
     }
 
+    .checksum {
+      color: var(--muted);
+      font-size: 0.85rem;
+      overflow-wrap: anywhere;
+    }
+
     .download-info {
       margin-top: 16px;
       color: var(--muted);
@@ -252,23 +258,22 @@
     <h2>Dedicated SSD & NVMe Temperature Monitoring</h2>
 
     <p>
-      The best portable Windows software for dedicated SSD and NVMe
-      temperature monitoring. Monitor the thermal behavior of all connected
-      drives from one lightweight application.
+      Track drive temperatures, session peaks and live read/write activity in one
+      dashboard. Keep Mini Temps and Mini Tachs in view while you work.
     </p>
 
     <a class="button"
-       href="https://github.com/ShrimpBrime/SB-SSD-Temps-Releases/releases/download/v1.3.3/SB_SSD_Temps_v1.33.exe">
-      Download Free
+       href="https://github.com/ShrimpBrime/SB-SSD-Temps-Releases/releases/download/SB_SSD_Temps_v1.51/SB_SSD_Temps_v1.51.zip">
+      Download v1.51 (ZIP)
     </a>
 
     <a class="button secondary"
-       href="https://github.com/ShrimpBrime/SB-SSD-Temps-Releases">
-      View on GitHub
+       href="https://github.com/ShrimpBrime/SB-SSD-Temps-Releases/releases/tag/SB_SSD_Temps_v1.51">
+      Release notes
     </a>
 
     <p class="download-info">
-      Version 1.3.3 &nbsp;•&nbsp; Free &nbsp;•&nbsp; Portable &nbsp;•&nbsp; Digitally Signed &nbsp;•&nbsp; Windows
+      Version 1.51 &nbsp;•&nbsp; Free &nbsp;•&nbsp; Portable &nbsp;•&nbsp; Signed EXE &nbsp;•&nbsp; Windows 10/11 x64
     </p>
 
   </section>
@@ -293,8 +298,8 @@
       <div class="card">
         <h3>Multi-Drive Monitoring</h3>
         <p>
-          Monitor connected SSD and NVMe drives simultaneously from a single
-          interface.
+          See available readings for all detected drives, with session peaks,
+          recent trends and optional continuous scrolling.
         </p>
       </div>
 
@@ -325,16 +330,16 @@
       <div class="card">
         <h3>Live Drive Activity</h3>
         <p>
-          Watch live read and write activity with tachometer-style displays
-          and accurate numerical values.
+          Watch live read and write rates on the dashboard. Open Full Tach for
+          peak throughput and temperature graphs.
         </p>
       </div>
 
       <div class="card">
-        <h3>Portable Windows Software</h3>
+        <h3>Mini Temps and Mini Tachs</h3>
         <p>
-          No traditional installation required. Download, run and monitor your
-          storage temperatures.
+          Move the compact monitors anywhere on the desktop. Both can scroll
+          through the drive list and pause where you want.
         </p>
       </div>
 
@@ -349,21 +354,16 @@
       <h2>SB SSD TEMPS in Action</h2>
 
       <p class="intro">
-        Monitor SSD and NVMe M.2 PCIe Gen 4 and 5 temperatures, multiple drives, live drive activity,
-        thermal history and firmware-reported sensor limits from one portable Windows application.
-        This will help fix thermal throttling issues by pinpointing each sensor.
-        This app really helps you check if the SSD is overheating, simultaneously if you have multiple.
-        And provides the opportunity to create a safe NVMe temperature range.
-        A simple small utility for Checking the health of used SSD. This displays high temp time.
-        This can also be used as small form factor such as Laptop M.2 SSD temperature monitor,
-        Or Mini PC NVMe thermal throttling early warning and detection.
+        See the v1.51 dashboard, live tachometers and compact desktop monitors in action.
       </p>
 
-      <img
-        src="/SB-SSD-Temps-NVMe-Temperature-Monitor.png"
-        alt="SB SSD TEMPS portable Windows SSD and NVMe temperature monitoring software showing multi-drive activity, thermal history and NVMe sensor limits"
-        class="software-screenshot"
-        loading="lazy">
+      <video class="software-screenshot" width="960" height="540" controls
+             playsinline muted loop preload="none"
+             aria-label="SB SSD Temps dashboard and mini monitors demo"
+             poster="/sb-ssd-temps-v1.51-dashboard.png">
+        <source src="/sb-ssd-temps-v1.51-demo.webm" type="video/webm">
+        <a href="/sb-ssd-temps-v1.51-dashboard.png">View the dashboard screenshot</a>
+      </video>
 
     </section>
 
@@ -422,23 +422,25 @@
     <h2>Free to Download</h2>
 
     <p class="intro">
-      SB SSD TEMPS is available free through the official GitHub releases
-      repository. The application is portable and designed for Windows.
+      Download and extract the portable ZIP, then run the signed EXE. The app
+      requests administrator access for read-only drive monitoring.
     </p>
 
     <a class="button"
-       href="https://github.com/ShrimpBrime/SB-SSD-Temps-Releases/releases/download/v1.3.3/SB_SSD_Temps_v1.33.exe">
-      Download Free
+       href="https://github.com/ShrimpBrime/SB-SSD-Temps-Releases/releases/download/SB_SSD_Temps_v1.51/SB_SSD_Temps_v1.51.zip">
+      Download v1.51 (ZIP)
     </a>
 
     <a class="button secondary"
-       href="https://github.com/ShrimpBrime/SB-SSD-Temps-Releases">
-      View on GitHub
+       href="https://github.com/ShrimpBrime/SB-SSD-Temps-Releases/releases/tag/SB_SSD_Temps_v1.51">
+      Release notes
     </a>
 
     <p class="download-info">
-      Version 1.3.3 &nbsp;•&nbsp; Free &nbsp;•&nbsp; Portable &nbsp;•&nbsp; Digitally Signed &nbsp;•&nbsp; Windows
+      Version 1.51 &nbsp;•&nbsp; Free &nbsp;•&nbsp; Portable &nbsp;•&nbsp; Signed EXE &nbsp;•&nbsp; Windows 10/11 x64
     </p>
+
+    <p class="checksum">ZIP SHA-256 <code>ca080edf99b62c14a9c6da5c17c12397d2af75e31594cfad120701d0a1192ceb</code></p>
 
   </section>
 
@@ -455,10 +457,10 @@
   "name": "SB SSD TEMPS",
   "url": "https://sbssdtemps.com/",
   "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Windows",
+  "operatingSystem": "Windows 10 and Windows 11 (x64)",
   "description": "Free portable Windows software for dedicated SSD and NVMe temperature monitoring, including Composite, Controller and NAND temperatures, thermal thresholds, Thermal-Time history and live drive activity.",
-  "downloadUrl": "https://github.com/ShrimpBrime/SB-SSD-Temps-Releases/releases/download/v1.3.3/SB_SSD_Temps_v1.33.exe",
-  "softwareVersion": "1.3.3",
+  "downloadUrl": "https://github.com/ShrimpBrime/SB-SSD-Temps-Releases/releases/download/SB_SSD_Temps_v1.51/SB_SSD_Temps_v1.51.zip",
+  "softwareVersion": "1.51",
   "offers": {
     "@type": "Offer",
     "price": "0",
